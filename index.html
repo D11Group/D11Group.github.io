@@ -2,6 +2,14 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <script>
+      (function () {
+        try {
+          var r = sessionStorage.getItem('spa_redirect');
+          if (r) { sessionStorage.removeItem('spa_redirect'); history.replaceState(null, '', r); }
+        } catch (e) {}
+      })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>D11 Group</title>
     <meta name="description" content="D11 Group - eleven fields, one point of contact. Medical equipment, oil field services, financial services, law, IT, real estate, trading, tourism, shipping and citizenship guidance." />
